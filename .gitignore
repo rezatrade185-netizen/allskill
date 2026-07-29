@@ -1,0 +1,56 @@
+# =========================
+# Dependencies
+# =========================
+**/node_modules/
+
+# =========================
+# Environment
+# =========================
+**/.env
+**/.env.local
+**/.env.production
+**/.env.development
+
+# =========================
+# Build
+# =========================
+**/dist/
+**/build/
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Uploads
+# =========================
+backend/uploads/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+# Engineering documents (keep locally)
+ENGINEERING_*.md
+CHANGELOG.md
